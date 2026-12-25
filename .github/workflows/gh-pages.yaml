@@ -4,8 +4,8 @@ on:
   push:
     branches:
       - main  # Set a branch to deploy
-  schedule:
-    - cron:  '0,30 8-10 * * *'
+#  schedule:
+#    - cron:  '0,30 8-10 * * *'
 
 jobs:
   deploy:
